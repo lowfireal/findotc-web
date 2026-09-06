@@ -3,9 +3,9 @@
 // ==========================================
 
 const FINDOTC_STATS = {
-    listed: 150,       // Change to update Listed count
-    verified: 10,      // Change to update Verified count
-    subscribers: 95    // Change to update Subscribers count
+    listed: 200+,       // Change to update Listed count
+    verified: 10+,      // Change to update Verified count
+    subscribers: 200+    // Change to update Subscribers count
 };
 
 const LINKS = {
