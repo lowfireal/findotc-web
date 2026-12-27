@@ -106,6 +106,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
     function updateLanguage(lang) {
         currentLang = lang;
+        document.documentElement.lang = lang;
         langEnBtn.classList.toggle("active", lang === "en");
         langRuBtn.classList.toggle("active", lang === "ru");
 
