@@ -49,7 +49,8 @@ const TRANSLATIONS = {
         folderBtn: "Open Verified Folder",
         footerTitle: "Find your next OTC community.",
         footerSubtitle: "Explore FindOTC.",
-        footerBtn: "Open Directory →"
+        footerBtn: "Open Directory →",
+        support: "Support the project"
     },
     ru: {
         navAbout: "О нас",
@@ -82,7 +83,8 @@ const TRANSLATIONS = {
         folderBtn: "Открыть папку",
         footerTitle: "Найдите свое следующее OTC сообщество.",
         footerSubtitle: "Исследуйте FindOTC.",
-        footerBtn: "Открыть каталог →"
+        footerBtn: "Открыть каталог →",
+        support: "Поддержать проект"
     }
 };
 
