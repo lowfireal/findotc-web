@@ -28,7 +28,7 @@ const TRANSLATIONS = {
         heroSubtitle: "Discover Telegram communities for NFTs, Gifts, Usernames, P2P, TON and more.",
         heroBtn: "Open FindOTC",
         aboutTitle: "About FindOTC",
-        aboutText: "FindOTC is a directory built to make Telegram OTC communities easier to discover. From NFTs and Telegram Gifts to usernames, P2P trading and TON — FindOTC brings communities together in one place.",
+        aboutText: "FindOTC is a directory built to make Telegram OTC communities easier to discover. From NFTs and Telegram Gifts to usernames, P2P trading and TON, FindOTC brings communities together in one place.",
         statListed: "Listed communities",
         statVerified: "Verified communities",
         statSubs: "Directory subscribers",
@@ -50,7 +50,21 @@ const TRANSLATIONS = {
         footerTitle: "Find your next OTC community.",
         footerSubtitle: "Explore FindOTC.",
         footerBtn: "Open Directory →",
-        support: "Support the project"
+        support: "Support the project",
+        navGuides: "Guides",
+        fAbout: "About",
+        fContacts: "Contacts",
+        fPrivacy: "Privacy",
+        guidesTitle: "Trade with more care",
+        guidesText: "Informal deals are fast, and mistakes are hard to undo. These short guides show what to check before you send money or an asset.",
+        g0t: "How to make a Telegram OTC deal more safely",
+        g0d: "A step by step check before you send money or an asset in a Telegram deal.",
+        g1t: "How to check that a Telegram community is real",
+        g1d: "Signs of a copied or fake community and how to verify the original.",
+        g2t: "Collectible Telegram usernames: what to know before a deal",
+        g2d: "How collectible usernames differ from ordinary ones and how to check a sale.",
+        g3t: "Telegram collectible gifts: transfers, links and common traps",
+        g3d: "What a collectible gift is, how to check one and what to watch for in a trade."
     },
     ru: {
         navAbout: "О нас",
@@ -62,7 +76,7 @@ const TRANSLATIONS = {
         heroSubtitle: "Открывайте для себя Telegram-сообщества по NFT, Gifts, юзернеймам, P2P, TON и многому другому.",
         heroBtn: "Открыть FindOTC",
         aboutTitle: "О FindOTC",
-        aboutText: "FindOTC — это каталог, созданный для упрощения поиска OTC сообществ в Telegram. От NFT и Telegram Gifts до юзернеймов, P2P торговли и TON — FindOTC объединяет сообщества в одном месте.",
+        aboutText: "FindOTC это каталог, созданный для упрощения поиска OTC сообществ в Telegram. От NFT и Telegram Gifts до юзернеймов, P2P торговли и TON, FindOTC объединяет сообщества в одном месте.",
         statListed: "Сообществ в списке",
         statVerified: "Верифицированных сообществ",
         statSubs: "Подписчиков каталога",
@@ -84,7 +98,21 @@ const TRANSLATIONS = {
         footerTitle: "Найдите свое следующее OTC сообщество.",
         footerSubtitle: "Исследуйте FindOTC.",
         footerBtn: "Открыть каталог →",
-        support: "Поддержать проект"
+        support: "Поддержать проект",
+        navGuides: "Статьи",
+        fAbout: "О нас",
+        fContacts: "Контакты",
+        fPrivacy: "Конфиденциальность",
+        guidesTitle: "Меняйтесь осторожнее",
+        guidesText: "Неофициальные сделки проходят быстро, а ошибки трудно исправить. В коротких статьях сказано, что проверить до отправки денег или актива.",
+        g0t: "Как безопаснее провести OTC-сделку в Telegram",
+        g0d: "Пошаговая проверка перед тем, как отправить деньги или актив в Telegram.",
+        g1t: "Как проверить, что сообщество в Telegram настоящее",
+        g1d: "Признаки копии или фейка и как найти оригинал.",
+        g2t: "Коллекционные юзернеймы Telegram: что знать перед сделкой",
+        g2d: "Чем коллекционные юзернеймы отличаются от обычных и как проверить продажу.",
+        g3t: "Коллекционные подарки Telegram: передача, ссылки и ловушки",
+        g3d: "Что такое коллекционный подарок, как его проверить и чего опасаться при обмене."
     }
 };
 
@@ -118,6 +146,12 @@ document.addEventListener("DOMContentLoaded", () => {
         });
     }
 
+    const originals = new Map([...document.querySelectorAll("[data-ru]")].map(a => [a, a.getAttribute("href")]));
+    const applyLinks = () => originals.forEach((en, a) => a.setAttribute("href", currentLang === "ru" ? a.dataset.ru : en));
+    langEnBtn.addEventListener("click", () => setTimeout(applyLinks));
+    langRuBtn.addEventListener("click", () => setTimeout(applyLinks));
+    if (new URLSearchParams(location.search).get("lang") === "ru") { updateLanguage("ru"); applyLinks(); }
+
     langEnBtn.addEventListener("click", () => updateLanguage("en"));
     langRuBtn.addEventListener("click", () => updateLanguage("ru"));
 
@@ -137,6 +171,7 @@ document.addEventListener("DOMContentLoaded", () => {
     function animateCounter(id, targetValue) {
         const element = document.getElementById(id);
         let start = 0;
+        element.textContent = 0;
         const duration = 1500; // 1.5 seconds
         const stepTime = Math.abs(Math.floor(duration / targetValue));
         

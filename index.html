@@ -3,11 +3,11 @@
 <head>
     <meta charset="UTF-8">
     <meta http-equiv="Content-Security-Policy" content="object-src 'none'; base-uri 'none'">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-    <title>FindOTC — Telegram OTC Community Directory</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FindOTC | Telegram OTC Community Directory</title>
     <link rel="icon" type="image/png" href="/assets/images/favicon.png?v=2">
     <meta name="description" content="Discover Telegram OTC communities for NFTs, Gifts, Usernames, P2P, TON and more with FindOTC.">
-    <meta property="og:title" content="FindOTC — Telegram OTC Community Directory">
+    <meta property="og:title" content="FindOTC | Telegram OTC Community Directory">
     <meta property="og:description" content="Discover Telegram OTC communities for NFTs, Gifts, Usernames, P2P, TON and more with FindOTC.">
     <link rel="icon" href="assets/images/favicon.png" type="image/png"> <!-- Placeholder for your future favicon -->
     <link rel="stylesheet" href="style.css">
@@ -37,6 +37,7 @@
                 <a href="#achievements" data-i18n="navStats">Achievements</a>
                 <a href="#verified" data-i18n="navVerified">Verified</a>
                 <a href="#folder" data-i18n="navFolder">Folder</a>
+                <a href="/guides/" data-ru="/ru/guides/" data-i18n="navGuides">Guides</a>
             </nav>
             <div class="lang-switch">
                 <button id="lang-en" class="active">EN</button>
@@ -62,7 +63,7 @@
     <section id="about" class="about section-padding">
         <div class="container glass-card reveal">
             <h2 data-i18n="aboutTitle">About FindOTC</h2>
-            <p data-i18n="aboutText">FindOTC is a directory built to make Telegram OTC communities easier to discover. From NFTs and Telegram Gifts to usernames, P2P trading and TON — FindOTC brings communities together in one place.</p>
+            <p data-i18n="aboutText">FindOTC is a directory built to make Telegram OTC communities easier to discover. From NFTs and Telegram Gifts to usernames, P2P trading and TON, FindOTC brings communities together in one place.</p>
         </div>
     </section>
 
@@ -71,15 +72,15 @@
         <div class="container reveal">
             <div class="stats-grid">
                 <div class="stat-card glass-card">
-                    <div class="stat-number"><span id="stat-listed">0</span>+</div>
+                    <div class="stat-number"><span id="stat-listed">200</span>+</div>
                     <div class="stat-label" data-i18n="statListed">Listed communities</div>
                 </div>
                 <div class="stat-card glass-card">
-                    <div class="stat-number"><span id="stat-verified">0</span>+</div>
+                    <div class="stat-number"><span id="stat-verified">10</span>+</div>
                     <div class="stat-label" data-i18n="statVerified">Verified communities</div>
                 </div>
                 <div class="stat-card glass-card">
-                    <div class="stat-number"><span id="stat-subs">0</span>+</div>
+                    <div class="stat-number"><span id="stat-subs">200</span>+</div>
                     <div class="stat-label" data-i18n="statSubs">Directory subscribers</div>
                 </div>
             </div>
@@ -154,6 +155,20 @@
         </div>
     </section>
 
+    <!-- GUIDES -->
+    <section id="guides" class="section-padding">
+        <div class="container reveal">
+            <h2 data-i18n="guidesTitle">Trade with more care</h2>
+            <p class="benefits-intro" data-i18n="guidesText">Informal deals are fast, and mistakes are hard to undo. These short guides show what to check before you send money or an asset.</p>
+            <div class="guide-list">
+                <a class="guide-card glass-card" href="/guides/safe-deal/" data-ru="/ru/guides/safe-deal/"><h3 data-i18n="g0t">How to make a Telegram OTC deal more safely</h3><p data-i18n="g0d">A step by step check before you send money or an asset in a Telegram deal.</p></a>
+                <a class="guide-card glass-card" href="/guides/check-community/" data-ru="/ru/guides/check-community/"><h3 data-i18n="g1t">How to check that a Telegram community is real</h3><p data-i18n="g1d">Signs of a copied or fake community and how to verify the original.</p></a>
+                <a class="guide-card glass-card" href="/guides/usernames/" data-ru="/ru/guides/usernames/"><h3 data-i18n="g2t">Collectible Telegram usernames: what to know before a deal</h3><p data-i18n="g2d">How collectible usernames differ from ordinary ones and how to check a sale.</p></a>
+                <a class="guide-card glass-card" href="/guides/gifts/" data-ru="/ru/guides/gifts/"><h3 data-i18n="g3t">Telegram collectible gifts: transfers, links and common traps</h3><p data-i18n="g3d">What a collectible gift is, how to check one and what to watch for in a trade.</p></a>
+                </div>
+        </div>
+    </section>
+
     <!-- 7. FINAL CTA / FOOTER -->
     <footer class="final-cta section-padding">
         <div class="container reveal">
@@ -166,10 +181,11 @@
             <a href="#" id="footer-btn" class="cta-button primary-glow">
                 <span data-i18n="footerBtn">Open Directory →</span>
             </a>
-            <div class="copyright"><a href="https://ko-fi.com/davladostudio" target="_blank" rel="noopener" data-i18n="support" style="color:#fff;font-size:1.05rem;text-decoration:underline">Support the project</a><br><br>© FindOTC</div>
+            <div class="copyright"><a href="https://ko-fi.com/davladostudio" target="_blank" rel="noopener" data-i18n="support" style="color:#fff;font-size:1.05rem;text-decoration:underline">Support the project</a><nav class="foot-links"><a href="/guides/" data-ru="/ru/guides/" data-i18n="navGuides">Guides</a><a href="/about/" data-ru="/ru/about/" data-i18n="fAbout">About</a><a href="/contacts/" data-ru="/ru/contacts/" data-i18n="fContacts">Contacts</a><a href="/privacy/" data-ru="/ru/privacy/" data-i18n="fPrivacy">Privacy</a></nav>© FindOTC</div>
         </div>
     </footer>
 
     <script src="script.js"></script>
+    <script src="protect.js"></script>
 </body>
 </html>

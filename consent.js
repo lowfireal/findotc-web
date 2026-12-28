@@ -2,9 +2,9 @@
 (() => {
   const PUB = 'ca-pub-2867147929914791', KEY = 'ads-consent';
   const T = {
-    ru: ['Здесь есть реклама Google. С вашего согласия Google использует cookie. Без согласия реклама не загружается.', 'Принять', 'Отклонить', 'Подробнее', 'Настройки cookie', '/privacy/'],
-    bg: ['Тук има реклами на Google. С ваше съгласие Google използва бисквитки. Без съгласие рекламите не се зареждат.', 'Приемам', 'Отказвам', 'Повече', 'Настройки за бисквитки', '/bg/privacy/'],
-    en: ['This page has Google ads. With your consent Google uses cookies. Without it no ads are loaded.', 'Accept', 'Decline', 'More', 'Cookie settings', '/en/privacy/'],
+    ru: ['Здесь есть реклама Google. С вашего согласия Google использует cookie. Без согласия реклама не загружается.', 'Принять', 'Отклонить', 'Подробнее', 'Настройки cookie', '/ru/privacy/'],
+    bg: ['Тук има реклами на Google. С ваше съгласие Google използва бисквитки. Без съгласие рекламите не се зареждат.', 'Приемам', 'Отказвам', 'Повече', 'Настройки за бисквитки', '/privacy/'],
+    en: ['This page has Google ads. With your consent Google uses cookies. Without it no ads are loaded.', 'Accept', 'Decline', 'More', 'Cookie settings', '/privacy/'],
   };
   const t = () => T[document.documentElement.lang.slice(0, 2)] || T.en;
   const get = () => { try { return localStorage.getItem(KEY); } catch { return null; } };
@@ -30,7 +30,7 @@
     box.className = 'consent'; box.setAttribute('role', 'dialog'); box.setAttribute('aria-label', 'Cookie');
     const p = el('p', 'margin:0 0 10px;color:#141414', msg + ' ');
     const a = el('a', 'color:inherit;text-decoration:underline', more);
-    a.href = 'https://davlado.findotc.space' + href; a.target = '_blank'; a.rel = 'noopener';
+    a.href = href; a.target = '_blank'; a.rel = 'noopener';
     p.appendChild(a);
     const row = el('div', 'display:flex;gap:8px');
     for (const [label, v] of [[no, 'no'], [yes, 'yes']]) {

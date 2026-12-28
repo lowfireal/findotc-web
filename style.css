@@ -255,3 +255,30 @@ p { color: var(--text-muted); font-size: 1rem; }
 .reveal { opacity: 0; transform: translateY(30px); transition: opacity 0.8s ease-out, transform 0.8s ease-out; }
 .reveal.active { opacity: 1; transform: translateY(0); }
 @media (prefers-reduced-motion: reduce) { .reveal { transition: none; transform: none; opacity: 1; } }
+
+/* Protection against copying and dragging */
+body { -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; -webkit-tap-highlight-color: transparent; }
+a, a * { -webkit-user-select: text; user-select: text; }
+img { -webkit-user-drag: none; }
+
+/* Text pages */
+.topbar { display: flex; justify-content: space-between; align-items: center; max-width: 720px; margin: 0 auto; padding: 18px 20px; }
+.topbar a { color: var(--text-main); text-decoration: none; }
+.topbar .other { color: var(--brand-cyan); font-weight: bold; padding: 8px; }
+.doc { max-width: 720px; margin: 0 auto; padding: 16px 20px 40px; overflow-wrap: break-word; }
+.doc h1 { font-size: clamp(1.7rem, 6vw, 2.4rem); line-height: 1.2; margin-bottom: 24px; }
+.doc h2 { font-size: 1.25rem; margin: 30px 0 10px; }
+.doc p, .doc li { color: #b6c2d4; margin-bottom: 14px; line-height: 1.7; }
+.doc ul { padding-left: 20px; }
+.doc a { color: var(--brand-cyan); }
+.more { margin-top: 40px; border-top: 1px solid var(--card-border); }
+.doc .updated { font-size: 0.85rem; }
+.guide-list { display: grid; gap: 14px; }
+@media (min-width: 768px) { .guide-list { grid-template-columns: 1fr 1fr; } }
+.guide-card { display: block; text-decoration: none; padding: 22px; }
+.guide-card h2, .guide-card h3 { color: var(--text-main); font-size: 1.1rem; line-height: 1.35; margin: 0 0 8px; }
+.guide-card p { font-size: 0.92rem; margin: 0; }
+.site-foot { text-align: center; padding: 28px 20px 40px; border-top: 1px solid rgba(255,255,255,0.05); }
+.site-foot nav, .foot-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px 18px; margin-bottom: 14px; }
+.site-foot a, .foot-links a { color: #b6c2d4; text-decoration: none; padding: 6px 0; font-size: 0.9rem; }
+.foot-links { margin-top: 20px; }

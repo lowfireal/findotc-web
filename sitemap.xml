@@ -1,6 +1,20 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://findotc.space/</loc>
-  </url>
+  <url><loc>https://findotc.space/</loc></url>
+  <url><loc>https://findotc.space/about/</loc></url>
+  <url><loc>https://findotc.space/ru/about/</loc></url>
+  <url><loc>https://findotc.space/contacts/</loc></url>
+  <url><loc>https://findotc.space/ru/contacts/</loc></url>
+  <url><loc>https://findotc.space/privacy/</loc></url>
+  <url><loc>https://findotc.space/ru/privacy/</loc></url>
+  <url><loc>https://findotc.space/guides/safe-deal/</loc></url>
+  <url><loc>https://findotc.space/ru/guides/safe-deal/</loc></url>
+  <url><loc>https://findotc.space/guides/check-community/</loc></url>
+  <url><loc>https://findotc.space/ru/guides/check-community/</loc></url>
+  <url><loc>https://findotc.space/guides/usernames/</loc></url>
+  <url><loc>https://findotc.space/ru/guides/usernames/</loc></url>
+  <url><loc>https://findotc.space/guides/gifts/</loc></url>
+  <url><loc>https://findotc.space/ru/guides/gifts/</loc></url>
+  <url><loc>https://findotc.space/guides/</loc></url>
+  <url><loc>https://findotc.space/ru/guides/</loc></url>
 </urlset>
